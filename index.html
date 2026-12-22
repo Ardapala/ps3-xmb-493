@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b43">
+  <title>PS3 XMB 4.93 HFW Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="shade"></div>
+  <header class="topbar">
+    <div class="brand"><span class="orb">✦</span><span>PlayStation 3</span></div>
+    <div class="system"><span id="clock">--:--</span><span class="dot">●</span><span>HFW 4.93</span></div>
+  </header>
+
+  <main class="xmb" aria-label="XMB menu">
+    <div class="category-row" id="categories" aria-label="Kategoriler"></div>
+    <section class="items-panel">
+      <div class="section-label" id="sectionLabel">Kullanıcı</div>
+      <div id="items" class="items" role="listbox" aria-label="Menü öğeleri"></div>
+      <div class="hint" id="hint">← → kategori · ↑ ↓ öğe · Enter seç</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>◯ Geri</span><span>✕ Seç</span><span>OPTIONS Menü</span>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
